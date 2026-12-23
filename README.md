@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has been archived and merged into [Granddave/aegis-rs](https://github.com/Granddave/aegis-rs)** (under `crates/aegis-vault-utils`).
+>
+> The `aegis-vault-utils` crate continues to be maintained and published to [crates.io](https://crates.io/crates/aegis-vault-utils) from that repository. Please open any issues or pull requests in [Granddave/aegis-rs](https://github.com/Granddave/aegis-rs).
+
 [![ci](https://github.com/Granddave/aegis-vault-utils/actions/workflows/ci.yml/badge.svg)](https://github.com/Granddave/aegis-vault-utils/actions)
 [![dependency status](https://deps.rs/repo/github/granddave/aegis-vault-utils/status.svg)](https://deps.rs/repo/github/granddave/aegis-vault-utils)
 [![Crates.io Version](https://img.shields.io/crates/v/aegis-vault-utils)](https://crates.io/crates/aegis-vault-utils)
